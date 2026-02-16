@@ -80,7 +80,7 @@ This means **recent discoveries naturally outweigh old ones**, and stale knowled
 ## Setup (One Command)
 
 ```bash
-git clone https://github.com/elinewman12/claude-self-learning.git
+git clone https://github.com/eli-newman/claude-self-learning.git
 cd claude-self-learning
 bash setup.sh
 ```
