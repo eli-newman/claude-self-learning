@@ -1,0 +1,5 @@
+{"timestamp":1739800000,"category":"learning","content":"The issue was that Next.js App Router requires 'use client' directive for any component using useState or useEffect","session":"abc123","project":"/Users/me/my-app"}
+{"timestamp":1739750000,"category":"mistake","content":"I accidentally overwrote the migration file — always check git status before writing to db/migrations","session":"def456","project":"/Users/me/my-app"}
+{"timestamp":1739700000,"category":"pattern","content":"The trick is to use zod schemas for both API validation and TypeScript types — single source of truth","session":"ghi789","project":"/Users/me/my-api"}
+{"timestamp":1739650000,"category":"decision","content":"Decided to use server actions instead of API routes for form submissions since this is a Next.js 14 app","session":"jkl012","project":"/Users/me/my-app"}
+{"timestamp":1739600000,"category":"architecture","content":"Design decision: keep all database queries in a /lib/db/ layer rather than inline in API routes for testability","session":"mno345","project":"/Users/me/my-api"}

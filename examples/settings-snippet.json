@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/learning-inject.sh",
+            "timeout": 5000,
+            "statusMessage": "Loading prior learnings..."
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/learning-extract.sh",
+            "timeout": 60000
+          }
+        ]
+      }
+    ]
+  }
+}
